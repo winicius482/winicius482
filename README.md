@@ -1,8 +1,8 @@
 # Olá, eu sou o Winicius 👋
 
-Analista de Infraestrutura em transição para **Dados**, com foco em análise, BI e engenharia de dados.
+Analista de Infraestrutura com foco em **Dados**: análise, BI e engenharia de dados.
 
-- 💼 Buscando vagas de **Analista de Dados**, **Analista de BI** ou **Engenheiro de Dados Jr.**
+- 📊 Interesse em **análise de dados**, **BI** e **engenharia de dados**
 - 🌱 Construindo um pipeline com **Apache Airflow** sobre os dados abertos da Câmara dos Deputados
 - 🏢 Hoje: infraestrutura de TI em ambiente Microsoft/Azure (Entra ID, Intune)
 - 🎓 Gestão da Tecnologia da Informação (UniFECAF) · Técnico em Desenvolvimento de Sistemas (SENAI)
